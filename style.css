@@ -15,8 +15,8 @@
   --glass: rgba(255, 255, 255, 0.04);
   --ink: #edefe9;         /* primary text */
   --muted: #8a9499;       /* secondary text */
-  --accent: #33e6a6;      /* mint — "build passing" green */
-  --accent-2: #6c8cff;    /* cool blue, paired with accent for gradients */
+  --accent: #35e0c0;      /* DEV: teal — distinguishes dev from prod amber */
+  --accent-2: #5b8cff;    /* DEV: blue, paired with accent for gradients */
   --line: rgba(255, 255, 255, 0.08);
   --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
 }
@@ -455,4 +455,34 @@ footer .dot {
   .card-grid {
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+/* ---------- DEV environment marker ---------- */
+.env-ribbon {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 6px 12px;
+  color: #04120f;
+  background: repeating-linear-gradient(
+    45deg,
+    var(--accent) 0 14px,
+    var(--accent-2) 14px 28px
+  );
+}
+
+body {
+  padding-top: 30px; /* clears the fixed dev ribbon */
+}
+
+header {
+  top: 30px !important;
 }

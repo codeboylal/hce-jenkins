@@ -5,15 +5,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
-  <title>DevOps Practice Site</title>
+  <title>[DEV] DevOps Practice Site</title>
 </head>
 
 <body>
 
+  <!-- Environment marker: DEV build -->
+  <div class="env-ribbon">Environment: DEV &middot; dev-branch</div>
+
   <!-- Header / Navigation -->
   <header>
     <div class="container nav-bar">
-      <div class="brand"><span class="dot"></span>DevOps Practice</div>
+      <div class="brand"><span class="dot"></span>DevOps Practice <span class="eyebrow">dev</span></div>
 
       <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
         <span></span><span></span><span></span>
@@ -33,7 +36,7 @@
     <div class="aurora two"></div>
 
     <div class="container hero-content">
-      <span class="status-badge"><span class="status-dot"></span>build passing · deployed by Jenkins</span>
+      <span class="status-badge"><span class="status-dot"></span>DEV build · deployed by Jenkins</span>
 
       <h1>Himalaya College of Engineering<span class="gradient-text">Jenkins pipeline.</span></h1>
 
